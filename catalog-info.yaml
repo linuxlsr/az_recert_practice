@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: az_recert_practice
+  description: >
+    Code for Microsoft Learn tutorials (Azure recert practice).
+  annotations:
+    github.com/project-slug: linuxlsr/az_recert_practice
+  tags:
+    - azure
+    - learning
+spec:
+  type: other
+  lifecycle: experimental
+  owner: user:linuxlsr
